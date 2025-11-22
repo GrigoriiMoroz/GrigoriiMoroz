@@ -1,26 +1,33 @@
-<h1 align="center">Hi 👋, I'm Grigorii Moroz</h1>
-<h3 align="center">A ML and Oil & Gas Engineer</h3>
+# Hi, I'm Grigorii 👋
 
-- 🔭 I’m currently working on [HandsOnMachineLearning repo](https://github.com/Kekkerinotaco/Hands-on-machine-learning)
+🎧 **Data Scientist at [ZVUK](https://zvuk.com/)**  
+💡 Building ML systems for music analytics, recommendations & personalization  
 
-- 🌱 I’m currently learning **SQL, pytorch**
+📍 Moscow, Russia  
+📫 grighoriim@mail.ru  
+📱 [Telegram](https://t.me/MorozGY)  
 
-- 👨‍💻 All of my projects are available at [https://github.com/Kekkerinotaco](https://github.com/Kekkerinotaco)
+---
 
-- 📫 How to reach me **morozgrigoriyy@gmail.com**
+## 🎛️ Tech Stack & Skills
 
-- 📄 Know about my experiences [/Users/gymoroz/Desktop/untitled folder/MorozGY_resume.pdf](/Users/gymoroz/Desktop/untitled folder/MorozGY_resume.pdf)
+### **Languages & Data**
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/TrinoSQL-black?logo=Trino)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/morozgy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="morozgy" height="30" width="40" /></a>
-<a href="https://instagram.com/kekkerino_taco" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kekkerino_taco" height="30" width="40" /></a>
-</p>
-<a href="https://t.me/Moroz_GY" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kekkerino_taco" height="30" width="40" /></a>
-</p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### **Machine Learning & AI**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kekkerinotaco&show_icons=true&locale=en&layout=compact" alt="kekkerinotaco" /></p>
+### **MLOps & Infrastructure**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![ClearML](https://img.shields.io/badge/ClearML-00A3E0?style=flat-square&logo=clearml&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kekkerinotaco&show_icons=true&locale=en" alt="kekkerinotaco" /></p>
+### **Cloud & Big Data**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
